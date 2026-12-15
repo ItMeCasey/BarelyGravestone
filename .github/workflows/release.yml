@@ -52,7 +52,10 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: ${{ matrix.java }}
+          # Java 8 is for Forge's server launcher; the last version listed runs Gradle.
+          java-version: |
+            8
+            ${{ matrix.java }}
       - run: chmod +x ${{ matrix.layer }}/gradlew
       - name: Build and unit tests
         working-directory: ${{ matrix.layer }}
