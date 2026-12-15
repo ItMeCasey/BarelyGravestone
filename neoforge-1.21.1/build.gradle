@@ -99,14 +99,9 @@ tasks.withType(Test).configureEach {
 }
 
 // --- Map mod integration: JourneyMap (optional, compile-only API; nothing of it ships) ---
-// The API comes from JourneyMap's own Maven. -Pmapmod=journeymap adds the real mod to the dev client (from CurseForge via the
-// ItMeCasey mirror when its login is set, else Cursemaven).
+// The API is a pinned copy on the ItMeCasey Maven (JourneyMap publishes it only as snapshots). -Pmapmod=journeymap adds the real mod
+// to the dev client (from CurseForge via the mirror).
 repositories {
-    maven {
-        name = 'JourneyMap'
-        url = 'https://jm.gserv.me/repository/maven-public/'
-        content { includeGroup 'info.journeymap' }
-    }
     def imcUser = System.getenv('IMC_MAVEN_USER') ?: project.findProperty('imcMavenUser')
     def imcPass = System.getenv('IMC_MAVEN_PASSWORD') ?: project.findProperty('imcMavenPassword')
     if (imcUser && imcPass) {
@@ -114,7 +109,7 @@ repositories {
             name = 'ItMeCasey mirror'
             url = 'https://itmecasey.com/maven'
             credentials { username = imcUser; password = imcPass }
-            content { includeGroup 'curse.maven' }
+            content { includeGroup 'curse.maven'; includeGroup 'com.itmecasey' }
         }
     }
     maven {
@@ -124,7 +119,7 @@ repositories {
     }
 }
 dependencies {
-    compileOnly "info.journeymap:journeymap-api-neoforge:2.0.0-1.21.1-SNAPSHOT"
+    compileOnly "com.itmecasey:journeymap-api-neoforge:2.0.0-1.21.1-20261215"
 }
 if (project.hasProperty('mapmod') && project.property('mapmod') == 'journeymap') {
     dependencies {
