@@ -132,6 +132,7 @@ def main():
     ap.add_argument("--merge-base", action="store_true", help="diff against the merge base of --before and --sha (pull requests)")
     ap.add_argument("--files", nargs="*", help="changed paths to use instead of asking git (for tests)")
     ap.add_argument("--tag")
+    ap.add_argument("--all", action="store_true", help="build every layer (a manual run)")
     args = ap.parse_args()
 
     version = ""
@@ -140,8 +141,11 @@ def main():
         if not picked:
             raise SystemExit(f"No layer has mod_version {version or '(none found)'}: nothing to release")
     else:
-        files = args.files if args.files is not None else changed_files(args.before, args.sha, args.merge_base)
-        picked = pick_for_files(files)
+        if args.all:
+            picked = list(ALL)
+        else:
+            files = args.files if args.files is not None else changed_files(args.before, args.sha, args.merge_base)
+            picked = pick_for_files(files)
 
     lines = [f"matrix={json.dumps(matrix_json(picked))}", f"any={'true' if picked else 'false'}", f"count={len(picked)}"]
     print("\n".join(lines))
