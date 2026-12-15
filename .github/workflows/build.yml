@@ -26,7 +26,9 @@ jobs:
           PR_BASE: ${{ github.event.pull_request.base.sha }}
           PR_HEAD: ${{ github.event.pull_request.head.sha }}
         run: |
-          if [ "$EVENT" = "pull_request" ]; then
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            python3 .github/scripts/plan_matrix.py build --all
+          elif [ "$EVENT" = "pull_request" ]; then
             python3 .github/scripts/plan_matrix.py build --merge-base --before "$PR_BASE" --sha "$PR_HEAD"
           else
             python3 .github/scripts/plan_matrix.py build --before "$PUSH_BEFORE" --sha "$PUSH_SHA"
