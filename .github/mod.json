@@ -1,0 +1,13 @@
+{
+  "id": "barelygravestone",
+  "name": "Barely Gravestone",
+  "curseforge": {
+    "project_id": 1796268
+  },
+  "selftest": {
+    "task": "runGameTestServer",
+    "args": [
+      "-PdevTools"
+    ]
+  }
+}
