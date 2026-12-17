@@ -1,5 +1,7 @@
 ![Barely Gravestone](https://raw.githubusercontent.com/ItMeCasey/BarelyGravestone/main/branding/banners/banner.png)
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/F76xSwnpH4) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/barelygravestone/)
+
 **Graves for Forge and NeoForge: your items wait under a pike with your own skinned head on top, and an Obituary shows the way back.**
 
 When you die, everything you carry (inventory, armor, off-hand and Curios slots) goes into a gravestone where you fell. The grave is a thin pike with your real skin on its head. You get an Obituary: a book that tells you how, when and where you died and lists what is still in the grave. Dim particles drift from the Obituary toward the grave, and an empty-hand right-click on the grave collects it.
