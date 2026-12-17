@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: No GitHub account? Report on Discord
+    url: https://discord.gg/F76xSwnpH4
+    about: Post it in the mod's Discord channels instead.
   - name: How Barely Gravestone works and what it covers
     url: https://itmecasey.com/wiki/barelygravestone/
     about: Graves, the Obituary, collecting rules, the config file and the commands. Read this first.

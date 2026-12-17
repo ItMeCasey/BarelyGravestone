@@ -1,5 +1,7 @@
 # Barely Gravestone
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/F76xSwnpH4) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/barelygravestone/)
+
 ![Barely Gravestone](branding/banners/banner.png)
 
 **Graves for Forge and NeoForge.** When you die, everything you carry waits in a gravestone: a thin pike with your own skinned head on top. An Obituary tells you how, when and where you died and what is still in the grave, and particles lead you back to it.
