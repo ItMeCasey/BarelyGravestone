@@ -195,20 +195,15 @@ const ASSETS = {
     r.append(iconImg(104));
     r.append(el("div", {style: "display:flex;flex-direction:column;align-items:flex-start;gap:11px;flex:1"},
       half(pixelText("BarelyGravestone", 8)),
-      el("div", {class: "tag", style: "font-size:16px"}, "Your items wait in a grave. ", el("b", {}, "A pike, your head and an Obituary to find it.")),
-      el("div", {class: "meta", style: "gap:6px"},
-        el("span", {class: "pill on", style: "font-size:11px;padding:3px 9px"}, "Forge"),
-        el("span", {class: "pill on", style: "font-size:11px;padding:3px 9px"}, "NeoForge"),
-        el("span", {class: "pill", style: "font-size:11px;padding:3px 9px"}, "Skinned head"),
-        el("span", {class: "pill", style: "font-size:11px;padding:3px 9px"}, "Map markers"))));
+      el("div", {class: "tag", style: "font-size:21px"}, "Your items wait in a grave. ", el("b", {}, "A pike, your head and an Obituary to find it."))));
     r.append(grave(7));
   }],
   social: [1280, 640, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;text-align:center";
     r.append(iconImg(190));
     r.append(pixelText("BarelyGravestone", 9));
-    r.append(el("div", {class: "tag"}, "Graves with your skinned head on a pike, for Forge and NeoForge."));
-    r.append(pills([["Forge", 1], ["NeoForge", 1], ["Obituary book"], ["Configurable XP price"]]));
+    r.append(el("div", {class: "tag"}, "Graves with your skinned head on a pike."));
+    r.append(pills([["Obituary book"], ["Configurable XP price"]]));
   }],
   features: [1920, 1080, (r) => {
     r.style.cssText += "display:flex;align-items:center;justify-content:center;padding:40px 80px;gap:90px";
@@ -218,7 +213,7 @@ const ASSETS = {
       el("div", {class: "tag", style: "font-size:28px;line-height:1.5"},
         "A pike with your own skinned head marks the spot.", el("br"), "An Obituary tells you how, when and where you died, and what is left.", el("br"),
         "Particles lead you back. Right-click with an empty hand to collect."),
-      pills([["Forge", 1], ["NeoForge", 1], ["Curios slots"], ["Death markers on map mods"], ["MIT license"]])));
+      pills([["Curios slots"], ["Death markers on map mods"]])));
     r.append(el("div", {style: "display:flex;flex-direction:column;align-items:center;gap:36px"}, grave(18), page(760)));
   }],
   gallery: [1920, 1080, (r) => {
