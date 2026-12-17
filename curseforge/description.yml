@@ -1,0 +1,47 @@
+folder: BarelyGravestone
+name: Barely Gravestone
+discord: https://discord.gg/F76xSwnpH4
+wiki: https://itmecasey.com/wiki/barelygravestone/
+summary: Die, and your items wait under a pike with your own head on top.
+intro: 'Everything you carry goes into the grave, including armor, off-hand and Curios slots. You respawn with an Obituary: a book that
+  says how and where you died, lists what is still in the grave, and leads you back with a trail of particles.'
+sections:
+- header: features
+  title: Features
+  text: '- **Graves never expire** unless you set a timer.
+
+    - **Smart placement**, including at the surface if you die in water or lava.
+
+    - **Your actual skin** on the head.
+
+    - **The Obituary** shows the death message, time, dimension, coordinates and remaining items.'
+- header: collect
+  title: Settings
+  text: '- Collect by owner only (default) or anyone, with an option for teammates.
+
+    - An optional XP price for keeping your items.
+
+    - Expiry timer, coordinates, map marker and particles can each be changed.
+
+    - Operator commands to list, teleport to, remove and restore graves.'
+- header: compat
+  title: Compatibility
+  text: '- Curios
+
+    - JourneyMap waypoints and Antique Atlas markers
+
+    - FTB Teams and Open Parties and Claims
+
+    - ModJS scripting'
+faq:
+- - Does it work with keepInventory?
+  - 'The game rule wins: you keep your items and no grave is made.'
+- - What if there is no room for a grave?
+  - The items drop normally.
+- - Can I use it in my modpack?
+  - Yes.
+series: Barely
+related:
+- BarelySorts
+- BarelyHeard
+- BarelyQuesting
