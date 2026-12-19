@@ -1,6 +1,6 @@
 # Project Status
 <!-- status-format: 1 -->
-Updated: 2026-11-13
+Updated: 2026-12-11
 Summary: Barely Gravestone is built for all ten targets (Forge and NeoForge on 26.3, 26.2, 26.1.2, 1.21.1, 1.20.1); the reference builds were run on real clients, the release flow (CI, tag, CurseForge, wiki deploy) is the project manager's.
 Spend: none
 
@@ -37,3 +37,6 @@ Spend: none
 - [x] GitHub workflows, issue templates, upload script (project id 0 until the CurseForge project exists) (w:2)
 - [~] CI builds and releases only the versions that changed (plan job and tested path rules written and committed; not yet seen running on GitHub) (w:1)
 - [x] Push, CI run, v2026.11.1 tag, CurseForge upload and wiki deploy (project manager, 2026-11-10) (w:3)
+
+## Gallery
+- [x] CurseForge gallery sheets: four 1600x900 sheets in gallery/ (grave pike and obituary, particles and head, inventory and collect, grave emptied), built from a clean NeoForge 26.3 tour and uploaded to the CurseForge Media tab (w:2)
